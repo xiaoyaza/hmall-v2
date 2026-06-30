@@ -1,0 +1,188 @@
+15:35:37:101  INFO 28184 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+15:35:37:104  INFO 28184 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+15:35:37:105  INFO 28184 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+15:35:37:108  INFO 28184 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+15:35:37:202  INFO 28184 --- [item-service] [main] com.hmall.item.itemApplication           : Starting itemApplication using Java 17.0.15 with PID 28184 (D:\java\springcloud\hmall-v2\item-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+15:35:37:203 DEBUG 28184 --- [item-service] [main] com.hmall.item.itemApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+15:35:37:203  INFO 28184 --- [item-service] [main] com.hmall.item.itemApplication           : The following 1 profile is active: "local"
+15:35:37:576  INFO 28184 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:35:37:577  INFO 28184 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:35:37:590  INFO 28184 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+15:35:37:677  INFO 28184 --- [item-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b17dce6e-7e7b-3268-bdbc-a1da20da298e
+15:35:37:864  INFO 28184 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+15:35:37:869  INFO 28184 --- [item-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:35:37:870  INFO 28184 --- [item-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+15:35:37:905  INFO 28184 --- [item-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:35:37:905  INFO 28184 --- [item-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 681 ms
+15:35:39:404  INFO 28184 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:35:39:491  INFO 28184 --- [item-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@72bca894
+15:35:40:760  INFO 28184 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:35:40:792  INFO 28184 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+15:35:40:814  INFO 28184 --- [item-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+15:35:40:814  INFO 28184 --- [item-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+15:35:41:304  INFO 28184 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+15:35:41:305  INFO 28184 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+15:35:41:306  INFO 28184 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+15:35:41:306  INFO 28184 --- [item-service] [main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+15:35:41:441  INFO 28184 --- [item-service] [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.230.1:8081 register finished
+15:35:42:520  INFO 28184 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:35:42:524  INFO 28184 --- [item-service] [main] com.hmall.item.itemApplication           : Started itemApplication in 6.697 seconds (process running for 6.946)
+15:37:16:645  WARN 28184 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Start destroying ThreadPool
+15:37:16:645  WARN 28184 --- [item-service] [Thread-16] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:37:16:645  WARN 28184 --- [item-service] [Thread-18] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:37:16:645  WARN 28184 --- [item-service] [Thread-16] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:37:16:647  WARN 28184 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Destruction of the end
+15:37:16:647  WARN 28184 --- [item-service] [Thread-18] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:37:16:647  INFO 28184 --- [item-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+15:37:16:652  INFO 28184 --- [item-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+15:37:21:903  INFO 31728 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+15:37:21:906  INFO 31728 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+15:37:21:906  INFO 31728 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+15:37:21:910  INFO 31728 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+15:37:21:999  INFO 31728 --- [item-service] [main] com.hmall.item.itemApplication           : Starting itemApplication using Java 17.0.15 with PID 31728 (D:\java\springcloud\hmall-v2\item-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+15:37:21:999 DEBUG 31728 --- [item-service] [main] com.hmall.item.itemApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+15:37:22:000  INFO 31728 --- [item-service] [main] com.hmall.item.itemApplication           : The following 1 profile is active: "local"
+15:37:22:341  INFO 31728 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:37:22:342  INFO 31728 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:37:22:355  INFO 31728 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+15:37:22:439  INFO 31728 --- [item-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b17dce6e-7e7b-3268-bdbc-a1da20da298e
+15:37:22:629  INFO 31728 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+15:37:22:634  INFO 31728 --- [item-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:37:22:634  INFO 31728 --- [item-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+15:37:22:668  INFO 31728 --- [item-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:37:22:668  INFO 31728 --- [item-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 648 ms
+15:37:23:213  INFO 12216 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+15:37:23:216  INFO 12216 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+15:37:23:216  INFO 12216 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+15:37:23:219  INFO 12216 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+15:37:23:301  INFO 12216 --- [item-service] [main] com.hmall.item.itemApplication           : Starting itemApplication using Java 17.0.15 with PID 12216 (D:\java\springcloud\hmall-v2\item-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+15:37:23:301 DEBUG 12216 --- [item-service] [main] com.hmall.item.itemApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+15:37:23:301  INFO 12216 --- [item-service] [main] com.hmall.item.itemApplication           : The following 1 profile is active: "-Dserver.port=8083"
+15:37:23:659  INFO 12216 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:37:23:660  INFO 12216 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:37:23:673  INFO 12216 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+15:37:23:756  INFO 12216 --- [item-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b17dce6e-7e7b-3268-bdbc-a1da20da298e
+15:37:23:941  INFO 12216 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+15:37:23:946  INFO 12216 --- [item-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:37:23:946  INFO 12216 --- [item-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+15:37:23:982  INFO 12216 --- [item-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:37:23:982  INFO 12216 --- [item-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 662 ms
+15:37:24:188  INFO 31728 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:24:295  INFO 31728 --- [item-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@1fc793c2
+15:37:25:472  INFO 12216 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:25:557  INFO 12216 --- [item-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@52d10fb8
+15:37:25:596  INFO 31728 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:25:628  INFO 31728 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+15:37:25:651  INFO 31728 --- [item-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+15:37:25:652  INFO 31728 --- [item-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+15:37:26:072  INFO 31728 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+15:37:26:072  INFO 31728 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+15:37:26:073  INFO 31728 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+15:37:26:073  INFO 31728 --- [item-service] [main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+15:37:26:089  INFO 31728 --- [item-service] [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.230.1:8081 register finished
+15:37:26:850  INFO 12216 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:26:881  WARN 12216 --- [item-service] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+15:37:26:892  INFO 12216 --- [item-service] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+15:37:26:900 ERROR 12216 --- [item-service] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+15:37:27:176  INFO 31728 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:27:182  INFO 31728 --- [item-service] [main] com.hmall.item.itemApplication           : Started itemApplication in 6.55 seconds (process running for 6.794)
+15:37:27:887  WARN 12216 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Start destroying ThreadPool
+15:37:53:342  INFO 31820 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+15:37:53:345  INFO 31820 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+15:37:53:345  INFO 31820 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+15:37:53:348  INFO 31820 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+15:37:53:428  INFO 31820 --- [item-service] [main] com.hmall.item.itemApplication           : Starting itemApplication using Java 17.0.15 with PID 31820 (D:\java\springcloud\hmall-v2\item-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+15:37:53:428 DEBUG 31820 --- [item-service] [main] com.hmall.item.itemApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+15:37:53:428  INFO 31820 --- [item-service] [main] com.hmall.item.itemApplication           : The following 1 profile is active: "-Dserver.port=8083"
+15:37:53:770  INFO 31820 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:37:53:771  INFO 31820 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:37:53:784  INFO 31820 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+15:37:53:867  INFO 31820 --- [item-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b17dce6e-7e7b-3268-bdbc-a1da20da298e
+15:37:54:052  INFO 31820 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+15:37:54:057  INFO 31820 --- [item-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:37:54:058  INFO 31820 --- [item-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+15:37:54:091  INFO 31820 --- [item-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:37:54:091  INFO 31820 --- [item-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 643 ms
+15:37:55:571  INFO 31820 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:55:660  INFO 31820 --- [item-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@77b21474
+15:37:56:943  INFO 31820 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:56:970  WARN 31820 --- [item-service] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+15:37:56:980  INFO 31820 --- [item-service] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+15:37:56:986 ERROR 31820 --- [item-service] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+15:37:57:975  WARN 31820 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Start destroying ThreadPool
+15:37:57:975  WARN 31820 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Destruction of the end
+15:39:08:457  INFO 13640 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback12.LogbackNacosLoggingAdapterBuilder
+15:39:08:459  INFO 13640 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapterBuilder
+15:39:08:459  INFO 13640 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter: com.alibaba.nacos.logger.adapter.logback14.LogbackNacosLoggingAdapter match ch.qos.logback.classic.Logger success.
+15:39:08:462  INFO 13640 --- [item-service] [main] c.a.nacos.client.logging.NacosLogging    : Nacos Logging Adapter Builder: com.alibaba.nacos.logger.adapter.log4j2.Log4j2NacosLoggingAdapterBuilder
+15:39:08:541  INFO 13640 --- [item-service] [main] com.hmall.item.itemApplication           : Starting itemApplication using Java 17.0.15 with PID 13640 (D:\java\springcloud\hmall-v2\item-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+15:39:08:541 DEBUG 13640 --- [item-service] [main] com.hmall.item.itemApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+15:39:08:541  INFO 13640 --- [item-service] [main] com.hmall.item.itemApplication           : The following 1 profile is active: "local"
+15:39:08:880  INFO 13640 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:39:08:882  INFO 13640 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:39:08:895  INFO 13640 --- [item-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+15:39:08:981  INFO 13640 --- [item-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b17dce6e-7e7b-3268-bdbc-a1da20da298e
+15:39:09:166  INFO 13640 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+15:39:09:173  INFO 13640 --- [item-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:39:09:173  INFO 13640 --- [item-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+15:39:09:210  INFO 13640 --- [item-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:39:09:210  INFO 13640 --- [item-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 650 ms
+15:39:10:707  INFO 13640 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:39:10:801  INFO 13640 --- [item-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@1fc793c2
+15:39:12:064  INFO 13640 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:39:12:093  INFO 13640 --- [item-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path ''
+15:39:12:112  INFO 13640 --- [item-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+15:39:12:112  INFO 13640 --- [item-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+15:39:12:499  INFO 13640 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+15:39:12:500  INFO 13640 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+15:39:12:500  INFO 13640 --- [item-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+15:39:12:500  INFO 13640 --- [item-service] [main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+15:39:12:517  INFO 13640 --- [item-service] [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP item-service 192.168.230.1:8083 register finished
+15:39:13:605  INFO 13640 --- [item-service] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:39:13:611  INFO 13640 --- [item-service] [main] com.hmall.item.itemApplication           : Started itemApplication in 6.425 seconds (process running for 6.665)
+15:41:11:071  WARN 31728 --- [item-service] [Thread-18] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:41:11:071  WARN 31728 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Start destroying ThreadPool
+15:41:11:071  WARN 31728 --- [item-service] [Thread-16] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:41:11:071  WARN 31728 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Destruction of the end
+15:41:11:071  WARN 31728 --- [item-service] [Thread-16] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:41:11:071  WARN 31728 --- [item-service] [Thread-18] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:41:11:071  WARN 13640 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Start destroying ThreadPool
+15:41:11:071  WARN 13640 --- [item-service] [Thread-18] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+15:41:11:071  WARN 13640 --- [item-service] [Thread-16] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+15:41:11:072  WARN 13640 --- [item-service] [Thread-16] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+15:41:11:072  WARN 13640 --- [item-service] [Thread-2] c.a.n.common.executor.ThreadPoolManager  : [ThreadPoolManager] Destruction of the end
+15:41:11:072  INFO 31728 --- [item-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+15:41:11:072  WARN 13640 --- [item-service] [Thread-18] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+15:41:11:072  INFO 13640 --- [item-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+15:41:11:076  INFO 31728 --- [item-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+15:41:11:077  INFO 13640 --- [item-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.

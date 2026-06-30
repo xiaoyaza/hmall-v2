@@ -1,0 +1,58 @@
+11:48:03:244  INFO 28220 --- [hm-service] [main] com.hmall.item.itemApplication           : Starting itemApplication using Java 17.0.15 with PID 28220 (D:\java\springcloud\hmall-v2\item-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+11:48:03:244 DEBUG 28220 --- [hm-service] [main] com.hmall.item.itemApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+11:48:03:245  INFO 28220 --- [hm-service] [main] com.hmall.item.itemApplication           : The following 1 profile is active: "local"
+11:48:03:653  INFO 28220 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+11:48:03:654  INFO 28220 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+11:48:03:668  INFO 28220 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+11:48:03:945  INFO 28220 --- [hm-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+11:48:03:950  INFO 28220 --- [hm-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+11:48:03:950  INFO 28220 --- [hm-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+11:48:03:981  INFO 28220 --- [hm-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+11:48:03:981  INFO 28220 --- [hm-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 714 ms
+11:48:04:409  INFO 28220 --- [hm-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@24b6b8f6
+11:48:04:613  INFO 28220 --- [hm-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+11:48:04:618  INFO 28220 --- [hm-service] [main] com.hmall.item.itemApplication           : Started itemApplication in 1.58 seconds (process running for 1.895)
+11:48:16:364  INFO 28220 --- [hm-service] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+11:48:16:364  INFO 28220 --- [hm-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+11:48:16:365  INFO 28220 --- [hm-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+11:48:16:708  INFO 28220 --- [hm-service] [http-nio-8081-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 146 ms
+11:48:31:437  INFO 28220 --- [hm-service] [http-nio-8081-exec-4] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+11:48:31:588  INFO 28220 --- [hm-service] [http-nio-8081-exec-4] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@42b83e07
+11:48:31:589  INFO 28220 --- [hm-service] [http-nio-8081-exec-4] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+11:48:42:525  WARN 28220 --- [hm-service] [http-nio-8081-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "手机"]
+11:49:49:397  WARN 28220 --- [hm-service] [http-nio-8081-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'java.util.List'; For input string: "[1054661322597744600]"]
+11:50:33:034  INFO 33456 --- [hm-service] [main] com.hmall.cart.CartApplication           : Starting CartApplication using Java 17.0.15 with PID 33456 (D:\java\springcloud\hmall-v2\cart-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+11:50:33:035 DEBUG 33456 --- [hm-service] [main] com.hmall.cart.CartApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+11:50:33:035  INFO 33456 --- [hm-service] [main] com.hmall.cart.CartApplication           : The following 1 profile is active: "local"
+11:50:33:427  INFO 33456 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+11:50:33:428  INFO 33456 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+11:50:33:444  INFO 33456 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+11:50:33:726  INFO 33456 --- [hm-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+11:50:33:730  INFO 33456 --- [hm-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+11:50:33:730  INFO 33456 --- [hm-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+11:50:33:761  INFO 33456 --- [hm-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+11:50:33:762  INFO 33456 --- [hm-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 708 ms
+11:50:34:193  INFO 33456 --- [hm-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@5f031ebd
+11:50:34:411  INFO 33456 --- [hm-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+11:50:34:417  INFO 33456 --- [hm-service] [main] com.hmall.cart.CartApplication           : Started CartApplication in 1.612 seconds (process running for 1.923)
+11:50:45:492  INFO 33456 --- [hm-service] [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+11:50:45:492  INFO 33456 --- [hm-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+11:50:45:493  INFO 33456 --- [hm-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+11:50:45:852  INFO 33456 --- [hm-service] [http-nio-8082-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 139 ms
+11:51:56:157  WARN 28220 --- [hm-service] [http-nio-8081-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Failed to convert value of type 'java.lang.String' to required type 'java.util.List'; For input string: "[317578]"]
+11:54:42:028  INFO 28220 --- [hm-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+11:54:42:032  INFO 28220 --- [hm-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+15:35:31:690  INFO 32632 --- [hm-service] [main] com.hmall.cart.CartApplication           : Starting CartApplication using Java 17.0.15 with PID 32632 (D:\java\springcloud\hmall-v2\cart-service\target\classes started by 橘右京 in D:\java\springcloud\hmall-v2)
+15:35:31:690 DEBUG 32632 --- [hm-service] [main] com.hmall.cart.CartApplication           : Running with Spring Boot v3.2.4, Spring v6.1.5
+15:35:31:691  INFO 32632 --- [hm-service] [main] com.hmall.cart.CartApplication           : The following 1 profile is active: "local"
+15:35:32:080  INFO 32632 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:35:32:082  INFO 32632 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:35:32:099  INFO 32632 --- [hm-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+15:35:32:443  INFO 32632 --- [hm-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+15:35:32:450  INFO 32632 --- [hm-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:35:32:450  INFO 32632 --- [hm-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+15:35:32:485  INFO 32632 --- [hm-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:35:32:485  INFO 32632 --- [hm-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 772 ms
+15:35:32:941  INFO 32632 --- [hm-service] [main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2bb7bd00
+15:35:33:187  INFO 32632 --- [hm-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+15:35:33:192  INFO 32632 --- [hm-service] [main] com.hmall.cart.CartApplication           : Started CartApplication in 1.737 seconds (process running for 2.074)
