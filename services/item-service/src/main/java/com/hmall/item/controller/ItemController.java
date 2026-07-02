@@ -3,12 +3,13 @@ package com.hmall.item.controller;
 
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.hmall.common.domain.PageDTO;
-import com.hmall.common.domain.PageQuery;
 import com.hmall.common.utils.BeanUtils;
 import com.hmall.item.domain.dto.ItemDTO;
 import com.hmall.item.domain.dto.OrderDetailDTO;
 import com.hmall.item.domain.po.Item;
+import com.hmall.item.domain.query.ItemPageQuery;
 import com.hmall.item.service.IItemService;
+import cn.hutool.core.util.StrUtil;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.RequiredArgsConstructor;
@@ -26,9 +27,16 @@ public class ItemController {
 
     @Operation(summary="分页查询商品")
     @GetMapping("/page")
-    public PageDTO<ItemDTO> queryItemByPage(PageQuery query) {
+    public PageDTO<ItemDTO> queryItemByPage(ItemPageQuery query) {
         // 1.分页查询
-        Page<Item> result = itemService.page(query.toMpPage("update_time", false));
+        Page<Item> result = itemService.lambdaQuery()
+                .eq(query.getId() != null, Item::getId, query.getId())
+                .like(StrUtil.isNotBlank(query.getKey()), Item::getName, query.getKey())
+                .eq(StrUtil.isNotBlank(query.getCategory()), Item::getCategory, query.getCategory())
+                .eq(StrUtil.isNotBlank(query.getBrand()), Item::getBrand, query.getBrand())
+                .ge(query.getMinPrice() != null, Item::getPrice, query.getMinPrice())
+                .le(query.getMaxPrice() != null, Item::getPrice, query.getMaxPrice())
+                .page(query.toMpPage("update_time", false));
         // 2.封装并返回
         return PageDTO.of(result, ItemDTO.class);
     }

@@ -12,6 +12,6 @@ public interface OrderClient {
      * 标记订单已支付
      * @param orderId
      */
-    @PutMapping("/{orderId")
-    public void markOrderPaySuccess(@PathVariable("orderId") Long orderId);
+    @PutMapping("/{orderId}")
+    void markOrderPaySuccess(@PathVariable("orderId") Long orderId);
 }

@@ -9,6 +9,9 @@ import lombok.EqualsAndHashCode;
 @Data
 @Schema(name ="商品分页查询条件")
 public class ItemPageQuery extends PageQuery {
+    @Schema(title="Item id")
+    private Long id;
+
     @Schema(title="搜索关键字")
     private String key;
     @Schema(title="商品分类")
