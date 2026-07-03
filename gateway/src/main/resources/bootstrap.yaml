@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+# 路由配置
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:8848
+      config:
+        namespace: abe9398c-6ab4-43be-96e1-72129b0c4b06
+      discovery:
+        namespace: abe9398c-6ab4-43be-96e1-72129b0c4b06
+  config:
+    import:
+      - optional:nacos:gateway.yaml
+      - optional:nacos:shared-jwt.yaml

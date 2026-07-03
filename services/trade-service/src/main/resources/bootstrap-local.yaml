@@ -1,0 +1,8 @@
+hm:
+  db:
+    host: localhost
+    pw: 1234
+    database: hm-trade
+  swagger:
+    title: 交易
+    package: com.hmall.trade.controller

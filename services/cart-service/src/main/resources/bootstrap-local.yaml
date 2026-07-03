@@ -1,0 +1,8 @@
+hm:
+  db:
+    host: localhost # 修改为你自己的虚拟机IP地址
+    pw: 1234 # 修改为docker中的MySQL密码
+    database: hm-cart
+  swagger:
+    title: 购物车
+    package: com.hmall.cart.controller

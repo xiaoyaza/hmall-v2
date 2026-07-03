@@ -1,0 +1,22 @@
+server:
+  port: 8085
+spring:
+  application:
+    name: trade-service
+  profiles:
+    active: local
+  cloud:
+    nacos:
+      server-addr: 127.0.0.1:8848
+      config:
+        encode: UTF-8
+        namespace: abe9398c-6ab4-43be-96e1-72129b0c4b06
+      discovery:
+        namespace: abe9398c-6ab4-43be-96e1-72129b0c4b06
+  config:
+    import:
+      - optional:nacos:shared-jdbc.yaml
+      - optional:nacos:shared-log.yaml
+      - optional:nacos:shared-swagger.yaml
+      - optional:nacos:shared-jwt.yaml
+      - optional:nacos:openfeign.yaml

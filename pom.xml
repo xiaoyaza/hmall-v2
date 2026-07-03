@@ -12,6 +12,7 @@
         <module>hm-common</module>
         <module>hm-api</module>
         <module>services</module>
+        <module>gateway</module>
     </modules>
 
     <parent>

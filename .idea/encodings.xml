@@ -1,18 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="Encoding">
-    <file url="file://$PROJECT_DIR$/../../../develop/maven_repository/org/springframework/boot/spring-boot-starter-parent/3.2.4/src/main/resources" charset="UTF-8" />
+  <component name="Encoding" native2AsciiForPropertiesFiles="true" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/gateway/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hm-api/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hm-common/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/cart-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/item-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/pay-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/pay-service/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/services/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/services/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/trade-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/user-service/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="PROJECT" charset="UTF-8" />
   </component>
 </project>
