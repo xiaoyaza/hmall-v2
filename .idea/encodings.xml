@@ -8,8 +8,12 @@
     <file url="file://$PROJECT_DIR$/services/item-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/pay-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/pay-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/trade-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/services/user-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
     <file url="PROJECT" charset="UTF-8" />
   </component>
 </project>

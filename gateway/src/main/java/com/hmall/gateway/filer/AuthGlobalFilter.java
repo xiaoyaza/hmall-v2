@@ -61,9 +61,9 @@ public class AuthGlobalFilter implements GlobalFilter {
 
         //5、令牌校验成功->解析令牌->获取令牌中用户信息->封装请求头->服务转发的时候，，一起传递给下游服务
         // 获取用户ID
-        String userIdStr = userId.toString();
+        String userIdString = userId.toString();
         ServerHttpRequest newRequest = request.mutate()
-                .headers(httpHeaders -> httpHeaders.set("user-info", userIdStr))
+                .headers(httpHeaders -> httpHeaders.set("user-info", userIdString))
                 .build();
         ServerWebExchange newExchange = exchange.mutate()
                 .request(newRequest)

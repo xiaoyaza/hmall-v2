@@ -1,4 +1,4 @@
-server:
+﻿server:
   port: 8082
 spring:
   application:
@@ -6,6 +6,10 @@ spring:
   profiles:
     active: local
   cloud:
+    sentinel:
+      transport:
+        dashboard: localhost:8090
+      http-method-specify: true
     nacos:
       server-addr: 127.0.0.1:8848
       config:
@@ -21,3 +25,6 @@ spring:
       - optional:nacos:shared-swagger.yaml
       - optional:nacos:shared-jwt.yaml
       - optional:nacos:openfeign.yaml
+feign:
+  sentinel:
+    enabled: true
