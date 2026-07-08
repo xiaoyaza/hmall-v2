@@ -20,3 +20,4 @@ spring:
       - optional:nacos:shared-swagger.yaml
       - optional:nacos:shared-jwt.yaml
       - optional:nacos:openfeign.yaml
+      - optional:nacos:seata.yml

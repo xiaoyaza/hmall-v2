@@ -1,7 +1,9 @@
 hm:
   db:
     host: mysql
-    pw: 123
+    pw: 1234
+    port: 3306
+    uname: root
     database: hm-item
   swagger:
     title: 商品

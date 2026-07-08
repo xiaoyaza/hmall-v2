@@ -1,6 +1,12 @@
 server:
   port: 8085
 spring:
+  rabbitmq:
+    host: localhost # 你的虚拟机IP
+    port: 5672 # 端口
+    virtual-host: /hmall # 虚拟主机
+    username: hmall # 用户名
+    password: 123456 # 密码
   application:
     name: trade-service
   profiles:
@@ -20,3 +26,4 @@ spring:
       - optional:nacos:shared-swagger.yaml
       - optional:nacos:shared-jwt.yaml
       - optional:nacos:openfeign.yaml
+      - optional:nacos:seata.yml
